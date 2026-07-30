@@ -9,8 +9,8 @@ import streamlit as st
 # Configuration
 # -----------------------------
 #API_KEY = Path("api_token.txt").read_text().strip()
-st.write("Secrets available:", list(st.secrets.keys()))
-st.write("API key length:", len(st.secrets["API_KEY"]))
+# st.write("Secrets available:", list(st.secrets.keys()))
+# st.write("API key length:", len(st.secrets["API_KEY"]))
 API_KEY = st.secrets["API_KEY"]
 TODAY = dt.date.today()
 DEFAULT_START = TODAY - dt.timedelta(days=365)
