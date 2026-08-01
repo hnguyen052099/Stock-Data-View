@@ -310,5 +310,5 @@ st.sidebar.markdown(
 
 st.markdown("---")
 st.caption(
-    "📈 Stock Data Viewer | Developed by Hieu Nguyen"
+    "📈 Stock Data Analysis | Developed by Hieu Nguyen"
 )
