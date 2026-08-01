@@ -14,7 +14,7 @@ TODAY = dt.date.today()
 DEFAULT_START = TODAY - dt.timedelta(days=365)
 
 st.set_page_config(
-    page_title="Stock Data Viewer",
+    page_title="Stock Data Analysis",
     page_icon="📈",
     layout="wide",
 )
@@ -23,7 +23,7 @@ st.set_page_config(
 # -----------------------------
 # Title
 # -----------------------------
-st.title("📈 Stock Data")
+st.title("📈 Stock Data Analysis")
 st.caption("Historical Stock Data + Future Price Prediction")
 
 
